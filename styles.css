@@ -25,9 +25,22 @@
   --radius-full: 9999px;
 }
 
+body {
+  font-family: var(--font-body);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0; 
+  margin-left: 1em;
+  margin-right: 1em;
+}
+
+/* ---------- Header Section ---------- */
+header {
+  border: 1px solid black
+}
 .navbar {
   display: flex;
-  flex: 1;
   justify-content: space-between;
   align-items: center;
 }
@@ -51,3 +64,39 @@ a {
   text-decoration: none;
   color: inherit;
 }
+
+h1, h2 {
+  font-family: var(--font-heading);
+}
+/* ---------- Header section ----------*/
+
+/* ---------- Main section ---------- */
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid black;
+}
+
+.mainSection2 {
+  display: flex;
+}
+/* ---------- Main section ---------- */
+
+/* ---------- Footer section ---------- */
+footer{
+  padding-bottom: 1em;
+  padding-left: 2em;
+  padding-right: 2em;
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid black;
+  
+}
+
+.footerNavList {
+  list-style-type: none;
+}
+/* ---------- Footer Section ---------- */
